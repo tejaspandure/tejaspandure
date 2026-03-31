@@ -84,15 +84,6 @@ I'm passionate about the intersection of **LLMs, retrieval systems, and agentic 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tejaspandure&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejaspandure&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</p>
-
----
-
 ## 📫 Let's Connect
 
 I'm actively looking for **AI Engineer / GenAI fresher roles** in India. If you're building something cool with LLMs or RAG — let's talk.
