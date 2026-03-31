@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://tejaspandure.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=flat&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/tejaspandure"><img src="https://img.shields.io/badge/LinkedIn-tejaspandure-0A66C2?style=flat&logo=linkedin" /></a>
   <a href="mailto:tejaspandure10@gmail.com"><img src="https://img.shields.io/badge/Email-tejaspandure10@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/tejaspandure"><img src="https://img.shields.io/badge/GitHub-tejaspandure-181717?style=flat&logo=github" /></a>
@@ -96,4 +97,4 @@ I'm passionate about the intersection of **LLMs, retrieval systems, and agentic 
 
 I'm actively looking for **AI Engineer / GenAI fresher roles** in India. If you're building something cool with LLMs or RAG — let's talk.
 
-> 📧 tejaspandure10@gmail.com · 🔗 [linkedin.com/in/tejaspandure](https://linkedin.com/in/tejaspandure)
+> 📧 tejaspandure10@gmail.com · 🔗 [linkedin.com/in/tejaspandure](https://linkedin.com/in/tejaspandure) · 🌐 [Portfolio](https://tejaspandure.github.io/portfolio/)
